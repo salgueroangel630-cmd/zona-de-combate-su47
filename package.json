@@ -1,0 +1,12 @@
+{
+  "name": "zona-de-combate-su47-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multijugador online para Zona de Combate SU-47 Berkut",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
